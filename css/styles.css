@@ -327,7 +327,7 @@ header.no-anim,header.no-anim *,header.no-anim:before,header.no-anim:after{trans
    ganha fundo opaco (o mesmo papel que antes vinha do body) e uma camada maior que a
    anterior; .is-stack a torna sticky. top e z-index vêm do JS. Cabeçalho (20) e rodapé
    ficam acima de todas. */
-.stack-on main>section:not(.hero){position:relative;background-color:var(--paper)}
+.stack-on main>section:not(.hero){position:relative;background-color:var(--section-background,var(--paper))}
 .stack-on main>section.is-stack{position:sticky}
 .stack-on main>section:not(.hero):not(:first-of-type){box-shadow:0 -18px 36px -22px rgba(17,12,11,.38)}
 .stack-on body>footer{position:relative;z-index:15}
@@ -433,7 +433,7 @@ header .nav-cta:hover { background: var(--red); border-color: var(--red); color:
   box-shadow: none;
 }
 .hero .button:hover, .button:hover { background: #f7c34b; }
-.manifesto { background: var(--blue); }
+.manifesto { --section-background: var(--blue); background: var(--section-background); }
 .explore { background: #f6e9cc; }
 .cards { gap: 16px; background: transparent; border: 0; }
 .card {
@@ -444,7 +444,7 @@ header .nav-cta:hover { background: var(--red); border-color: var(--red); color:
 }
 .card:nth-child(2) { border-top-color: var(--red); }
 .card:nth-child(3) { border-top-color: var(--gold); }
-.closing { background: #073b36; }
+.closing { --section-background: #073b36; background: var(--section-background); }
 .closing::before { background: linear-gradient(90deg, #073b36 0%, #073b36 40%, rgba(7, 59, 54, .25) 100%); }
 footer { background: #052f2b; color: #e7ebdf; }
 
