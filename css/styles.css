@@ -454,3 +454,60 @@ footer { background: #052f2b; color: #e7ebdf; }
   .hero-art { width: min(59vw, 270px); margin-top: 28px; }
   .closing::before { background: linear-gradient(180deg, rgba(7, 59, 54, .65), #073b36 73%); }
 }
+
+
+/* Alternância de fundos e contraste dos grafismos */
+.intro, .pillars, .agenda {
+  --section-background: var(--blue);
+  background: var(--section-background);
+  color: var(--paper);
+  isolation: isolate;
+}
+.intro .section-kicker, .intro h2 em,
+.pillars .section-kicker, .pillars h2 em,
+.agenda .section-kicker, .agenda h2 em, .agenda-item .symbol { color: var(--gold); }
+.intro-copy, .intro-copy strong, .pillars-head p,
+.agenda-head p, .agenda-item p { color: var(--paper); }
+.agenda-item { border-top-color: rgba(250, 245, 236, .32); }
+.card { color: var(--ink); }
+
+.intro::after, .pillars::after, .agenda::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 8% 3% 8% auto;
+  width: min(35vw, 360px);
+  height: auto;
+  opacity: .24;
+  pointer-events: none;
+  background: url('../assets/adinkra-pattern.svg') right center / contain no-repeat;
+}
+.pillars::after { left: 2%; right: auto; background-position: left center; }
+
+.manifesto, .explore, .closing {
+  --section-background: var(--paper);
+  background: var(--section-background);
+  color: var(--ink);
+}
+.manifesto .section-kicker, .manifesto h2 span,
+.closing h2 em, .closing .section-kicker { color: var(--red); }
+.manifesto p, .closing p, .pf-consent label, .pf-opt { color: var(--muted); }
+.manifesto::before, .explore::after { opacity: .23; }
+.manifesto::after, .closing::after { opacity: .4; }
+.closing::before {
+  background: linear-gradient(90deg, var(--paper) 0%, var(--paper) 45%, rgba(250,245,236,.86) 64%, transparent 100%);
+}
+.pf-title, .pf-field label, .pf-back, .pf-field input, .pf-field textarea { color: var(--ink); }
+.pf-field input, .pf-field textarea { background: #fffbf3; border-color: #66827a; }
+.pf-field input:hover, .pf-field textarea:hover,
+.pf-field input:focus-visible, .pf-field textarea:focus-visible {
+  background: white;
+  border-color: var(--blue);
+}
+.pf-back:hover { color: var(--red); }
+.closing .pf-status.is-ok { color: var(--blue); }
+.closing .pf-status.is-err { color: var(--red); }
+@media (max-width: 760px) {
+  .closing::before { background: rgba(250,245,236,.94); }
+  .intro::after, .pillars::after, .agenda::after { width: min(55vw, 300px); }
+}
