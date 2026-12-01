@@ -1,0 +1,364 @@
+:root{--ink:#17110f;--paper:#fff8ec;--paper2:#eee3d2;--red:#bd1720;--gold:#e0b64d;--blue:#17110f;--orange:#a8101b;--muted:#65594d;--line:rgba(23,17,15,.16);--serif:Georgia,'Times New Roman',serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}a{color:inherit}button{font:inherit}
+.skip{position:absolute;left:-999px;top:8px;background:white;padding:10px;z-index:9}.skip:focus{left:8px}
+header{position:absolute;inset:0 0 auto;z-index:5;color:#fff;padding:25px clamp(20px,5vw,76px);display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{width:60px;height:60px;max-height:60px;display:block;object-fit:cover;object-position:-10% 50%;border:2px solid var(--gold);border-radius:50%;background:#110c0b;box-shadow:0 0 0 4px rgba(189,23,32,.42)}.brand-name{font:700 13px/1.2 var(--sans);letter-spacing:.13em;text-transform:uppercase}.brand-name small{display:block;color:#ffd67d;font:500 10px/1.7 var(--sans);letter-spacing:.14em}
+nav{display:flex;gap:30px;align-items:center}nav a{font-size:12px;letter-spacing:.08em;text-decoration:none;color:#e3ddd2}nav a:hover{color:var(--gold)}.nav-cta{border:1px solid rgba(255,255,255,.5);padding:11px 15px}
+.hero{min-height:max(680px,min(94vh,850px));position:relative;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 77% 45%,rgba(189,23,32,.24),transparent 36%),linear-gradient(115deg,#110c0b 0%,#21100f 58%,#351214 100%);color:#fff;padding:120px clamp(24px,10vw,150px) 60px}
+.hero:after{content:"";position:absolute;right:-8vw;top:12%;width:min(52vw,660px);aspect-ratio:1;border:1px solid rgba(224,182,77,.4);border-radius:50%;box-shadow:0 0 0 28px rgba(224,182,77,.045),0 0 0 78px rgba(224,182,77,.04),0 0 0 140px rgba(224,182,77,.03)}
+.hero-logo{position:absolute;right:clamp(24px,8vw,120px);top:50%;transform:translateY(-43%);width:min(32vw,440px);height:auto;aspect-ratio:auto;object-fit:contain;border-radius:3px;z-index:1;box-shadow:0 20px 80px rgba(0,0,0,.3);border:1px solid rgba(224,182,77,.65);background:#080706}
+.hero-content{max-width:min(720px,60%);position:relative;z-index:2}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.25em;color:var(--gold);display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:34px;height:2px;background:var(--orange)}
+h1{font:400 clamp(54px,8.1vw,112px)/.94 var(--serif);letter-spacing:-.055em;margin:28px 0 24px;max-width:800px}h1 em{color:var(--gold);font-weight:400}.hero p{max-width:510px;color:#d5cec3;font-size:16px;line-height:1.75;margin:0 0 33px}.button{display:inline-flex;align-items:center;gap:13px;background:var(--gold);color:var(--ink);padding:15px 19px;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.06em;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px);background:#e4bd71}.button span{font-size:18px}
+.hero-note{position:absolute;bottom:35px;right:clamp(24px,5vw,76px);font:italic 13px var(--serif);color:#e8d9c4}
+section{padding:105px clamp(24px,10vw,150px)}.section-kicker{color:var(--red);font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin-bottom:22px}.intro{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:start}.intro h2,.manifesto h2,.agenda h2{font:400 clamp(38px,5vw,65px)/1.05 var(--serif);letter-spacing:-.04em;margin:0}.intro h2 em,.agenda h2 em{color:var(--red);font-style:italic}.intro-copy{font-size:16px;line-height:1.85;color:#4e473e;padding-top:12px}.intro-copy strong{color:var(--ink)}.intro-copy p{margin:0 0 18px}
+.manifesto{background:linear-gradient(120deg,#a50f17,#cf1c24);color:#fff;padding-top:95px;padding-bottom:95px;position:relative;overflow:hidden}.manifesto:after{content:"";position:absolute;right:4%;top:5%;width:310px;height:310px;background:url('../assets/adinkra-pattern.svg') center/contain no-repeat;opacity:.16}.manifesto:before{content:"";position:absolute;left:62%;bottom:-190px;width:410px;height:410px;background:url('../assets/baobab-watermark.svg') center/contain no-repeat;opacity:.18}.manifesto .section-kicker{color:#ffe08b}.manifesto h2{max-width:850px;position:relative;z-index:1}.manifesto h2 span{color:#ffe08b;font-style:italic}.manifesto p{max-width:590px;color:#fff0df;line-height:1.8;font-size:15px;margin:27px 0 0;position:relative;z-index:1}
+.pillars{padding-top:100px;padding-bottom:110px}.pillars-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px}.pillars h2{font:400 clamp(38px,5vw,62px)/1 var(--serif);letter-spacing:-.04em;margin:0}.pillars-head p{max-width:320px;color:var(--muted);line-height:1.65;font-size:14px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.card{background:var(--paper);padding:30px 29px 32px;min-height:280px;position:relative;transition:background .2s}.card:hover{background:#fffaf0}.card-number{font:italic 13px var(--serif);color:var(--red)}.card h3{font:400 27px/1.1 var(--serif);margin:50px 0 13px}.card p{font-size:14px;line-height:1.7;color:#5d554b;margin:0;max-width:310px}.card-mark{position:absolute;right:26px;top:25px;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--red);font-size:16px}
+.explore{background:linear-gradient(115deg,#f4dfae,#fff5df);display:grid;grid-template-columns:.8fr 1.2fr;gap:10%;align-items:start;position:relative;isolation:isolate}.explore:after{content:"";position:absolute;z-index:-1;right:0;bottom:-10px;width:min(44vw,480px);height:100%;background:url('../assets/baobab-watermark.svg') right bottom/contain no-repeat;opacity:.13}.explore h2{font:400 clamp(38px,5vw,62px)/1.02 var(--serif);letter-spacing:-.04em;margin:0}.explore h2 em{color:var(--red)}.explore-intro{font-size:14px;line-height:1.75;color:#5a5146;margin-top:20px}.tabs{display:flex;gap:8px;border-bottom:1px solid rgba(23,17,15,.2);padding-bottom:13px;margin-bottom:25px}.tab{background:transparent;border:0;color:#57483b;padding:8px 12px;cursor:pointer;font-size:12px;letter-spacing:.06em}.tab[aria-selected="true"]{background:var(--blue);color:#fff}.panel h3{font:400 29px var(--serif);margin:0 0 12px}.panel p{color:#514a40;font-size:14px;line-height:1.8;max-width:600px;margin:0}.panel .prompt{margin-top:22px;font-size:11px;color:var(--red);font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.agenda{padding-top:110px;padding-bottom:115px}.agenda-head{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:end;margin-bottom:50px}.agenda-head p{color:#5c544b;font-size:15px;line-height:1.8;margin:0}.agenda-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.agenda-item{border-top:1px solid var(--line);padding:22px 4px 26px;display:grid;grid-template-columns:70px 1fr;gap:20px}.agenda-item .symbol{font:italic 24px var(--serif);color:var(--red)}.agenda-item h3{font:400 24px var(--serif);margin:0 0 8px}.agenda-item p{color:#655d53;font-size:13px;line-height:1.7;margin:0}
+.closing{min-height:520px;background:linear-gradient(115deg,#110c0b,#3c1115);color:#fff;padding:90px clamp(24px,10vw,150px);position:relative;overflow:hidden;isolation:isolate}.closing-photo{position:absolute;z-index:-2;right:0;top:0;width:58%;height:100%;object-fit:cover;object-position:center 12%;opacity:.8}.closing:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#110c0b 0%,rgba(17,12,11,.98) 40%,rgba(17,12,11,.48) 68%,rgba(60,17,21,.3) 100%)}.closing:after{content:"";position:absolute;z-index:0;right:5%;top:7%;width:230px;height:230px;background:url('../assets/adinkra-pattern.svg') center/contain no-repeat;opacity:.1;pointer-events:none}.closing-copy{max-width:690px;position:relative;z-index:1}.closing h2{font:400 clamp(35px,4.8vw,60px)/1.05 var(--serif);letter-spacing:-.04em;margin:0 0 25px;max-width:680px}.closing h2 em{color:var(--gold)}.closing p{font-size:14px;line-height:1.8;color:#e0d6c9;max-width:450px;margin:0 0 23px}
+footer{background:#100e0c;color:#aaa093;padding:25px clamp(24px,5vw,76px);display:flex;justify-content:space-between;gap:20px;font-size:11px;line-height:1.6}footer strong{color:#eee3d2;font-weight:500}footer .footer-motto{font:italic 13px var(--serif);color:var(--gold)}
+.intro,.pillars,.agenda{position:relative;isolation:isolate}.intro:after{content:"";position:absolute;z-index:-1;right:2%;top:8%;width:min(24vw,230px);height:100%;background:url('../assets/adinkra-pattern.svg') right center/contain no-repeat;opacity:.055;pointer-events:none}.pillars:after{content:"";position:absolute;z-index:-1;left:-1%;bottom:0;width:min(25vw,260px);height:75%;background:url('../assets/baobab-watermark.svg') left bottom/contain no-repeat;opacity:.09;pointer-events:none}@media(max-width:760px){header{padding:18px 20px}.brand-mark{width:52px;height:52px;max-height:52px}nav{gap:12px}nav a:not(.nav-cta){display:none}.nav-cta{padding:10px 12px;font-size:10px}.hero{min-height:90svh;flex-direction:column;align-items:stretch;justify-content:center;padding:120px 25px 30px}.hero-logo{position:relative;order:1;align-self:flex-end;width:min(78vw,320px);right:auto;top:auto;bottom:auto;transform:none;margin:44px -7px 0 0}.hero-content{max-width:none}.hero:after{width:80vw;right:-28%}.hero-note{position:relative;order:2;bottom:auto;left:auto;right:auto;margin-top:28px}.hero p{font-size:15px}.intro,.explore,.agenda-head{grid-template-columns:1fr;gap:28px}.intro{gap:20px}section{padding:78px 25px}.manifesto{padding-top:76px;padding-bottom:76px}.manifesto:after{font-size:180px;right:-10%;top:22%}.pillars-head{display:block}.pillars-head p{margin-top:18px}.cards{grid-template-columns:1fr}.card{min-height:220px;padding:24px}.card h3{margin-top:35px}.agenda-grid{grid-template-columns:1fr;gap:0}.closing{min-height:620px;padding:72px 25px 64px}.closing-photo{width:100%;height:100%;object-position:center 27%;opacity:.36}.closing:before{background:linear-gradient(180deg,rgba(17,12,11,.58) 0%,rgba(17,12,11,.82) 40%,#110c0b 76%)}.closing-copy{max-width:100%;}.closing p{margin:24px 0}.closing .button{margin-top:0}footer{display:block;padding:22px 25px}footer .footer-motto{margin-top:8px}.tabs{gap:3px;flex-wrap:wrap}.tab{padding:8px 9px;font-size:11px}}
+
+/* Hero em tablets e notebooks estreitos: logo menor para não encostar no título */
+@media(min-width:761px) and (max-width:1100px){.hero-logo{width:28vw}}
+
+/* Telas muito estreitas (ex.: celular com zoom de 200%): as palavras mais longas de cada
+   título precisam caber inteiras na coluna. Acima de 299px nada muda.
+   Coluna útil ≈ 100vw - 32px de margem - 16px de folga para barra de rolagem.
+   Os coeficientes saem da palavra mais larga medida (ex.: "Conhecimento" ≈ 5,94× a fonte)
+   com 3% de folga; h2 e h3 encolhem juntos para manter a hierarquia. */
+@media(max-width:299px){
+  .hero{padding-left:16px;padding-right:16px}
+  section,.closing{padding-left:16px;padding-right:16px}
+  .hero h1{font-size:min(54px,calc((100vw - 48px)*.247))}
+  .intro h2,.manifesto h2,.pillars h2,.explore h2,.agenda h2{font-size:min(38px,calc((100vw - 48px)*.163))}
+  .closing h2{font-size:min(35px,calc((100vw - 48px)*.15))}
+  .panel h3{font-size:min(29px,calc((100vw - 48px)*.124))}
+  .card h3{font-size:min(27px,calc((100vw - 48px)*.116),calc((100vw - 98px)*.188))}
+  .agenda-item{grid-template-columns:1fr;gap:6px}
+  .agenda-item h3{font-size:min(24px,calc((100vw - 48px)*.103))}
+  header{padding-left:16px;padding-right:16px}
+  .button{padding-left:14px;padding-right:14px;gap:10px}
+  /* cartão: margem menor para "responsabilidade" caber; número não passa sob o círculo */
+  .card{padding-left:14px;padding-right:14px}
+  .card-mark{width:28px;height:28px;right:12px;top:20px}
+  .card-number{display:block;padding-right:34px}
+}
+@media(max-width:179px){.card{padding-left:8px;padding-right:8px}.card-mark{right:8px}}
+
+/* ===== Movimento · v1 (11/11/2026) ===================================== */
+/* Tokens de movimento: ajuste os tempos aqui. JS lê os seus em js/main.js. */
+:root{--ease-out:cubic-bezier(.22,.7,.2,1);--dur-enter:640ms;--dur-reveal:720ms;--shift-enter:16px;--shift-reveal:20px;--stagger:100ms}
+
+/* Foco visível nas cores da marca (dourado no escuro, vermelho no claro) */
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.skip:focus-visible,.intro :focus-visible,.pillars :focus-visible,.explore :focus-visible,.agenda :focus-visible{outline-color:var(--red)}
+.tab{transition:background-color .2s,color .2s}.tab:hover{color:var(--ink)}.tab[aria-selected="true"]:hover{color:#fff}
+
+/* Hero: entrada em sequência. A classe .motion vem do <head>; sem JS nada fica oculto.
+   fill-mode backwards devolve o transform original (hover do botão, posição da logo) ao terminar. */
+@keyframes pa-enter{from{opacity:0;transform:translate3d(0,var(--shift-enter),0)}to{opacity:1;transform:none}}
+@keyframes pa-fade{from{opacity:0}to{opacity:1}}
+.motion .hero-content>*{animation:pa-enter var(--dur-enter) var(--ease-out) backwards}
+.motion .hero-content>:nth-child(2){animation-delay:var(--stagger)}
+.motion .hero-content>:nth-child(3){animation-delay:calc(var(--stagger)*2)}
+.motion .hero-content>:nth-child(4){animation-delay:calc(var(--stagger)*3)}
+.motion .hero-logo{animation:pa-fade 900ms var(--ease-out) 250ms backwards}
+.motion .hero-note{animation:pa-fade 900ms ease 600ms backwards}
+
+/* Digitação de "da nossa memória.": texto completo para leitores de tela,
+   camada visual aria-hidden com letras que já ocupam seu espaço (sem pulo de layout). */
+.type-sr,.m-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.type-ch{visibility:hidden}.type-ch.on{visibility:visible}
+.type-ch.caret{position:relative}
+.type-ch.caret:after{content:"";visibility:visible;position:absolute;top:.14em;bottom:.04em;right:-.05em;width:.045em;min-width:2px;background:currentColor;animation:pa-blink .9s steps(1) infinite}
+.type-ch.caret.at-start:after{right:auto;left:-.06em}
+@keyframes pa-blink{50%{opacity:0}}
+
+/* Entradas ao rolar: a classe .reveal só é aplicada pelo JS a elementos abaixo da dobra
+   e removida ao final, devolvendo as transições originais. */
+.reveal{opacity:0;transform:translate3d(0,var(--shift-reveal),0);transition:opacity var(--dur-reveal) var(--ease-out),transform var(--dur-reveal) var(--ease-out);transition-delay:var(--reveal-delay,0ms)}
+.reveal.is-in{opacity:1;transform:none}
+
+/* Cards: detalhe discreto no hover, sem cursor de link (não são clicáveis) */
+.card-mark{transition:transform .35s var(--ease-out),border-color .35s,background-color .35s}
+@media(hover:hover){.card:hover .card-mark{transform:translateY(-3px);border-color:rgba(189,23,32,.5);background-color:rgba(189,23,32,.05)}}
+
+/* Parallax discreto: só grafismos decorativos. Valores definidos pelo JS (0 por padrão).
+   Usa a propriedade translate para não apagar transforms existentes. */
+.hero:after{translate:0 var(--par-ring,0px)}
+.manifesto:after{translate:0 var(--par-a,0px)}
+.manifesto:before{translate:0 var(--par-b,0px)}
+.closing:after{translate:0 var(--par-a,0px)}
+
+@media print{.reveal{opacity:1!important;transform:none!important}.type-ch{visibility:visible!important}}
+
+/* Movimento reduzido: tudo visível, sem animações, transições ou parallax */
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1!important;transform:none!important}.type-ch{visibility:visible!important}.type-ch.caret:after{display:none}.hero:after,.manifesto:before,.manifesto:after,.closing:after{translate:none!important}.closing-photo{clip-path:none!important;scale:none!important}}
+
+/* ===== Refino v3 (11/11/2026) ========================================== */
+/* As imagens otimizadas usam <picture>; o wrapper não altera o layout existente */
+picture{display:contents}picture>source{display:none}
+
+/* Legibilidade: rótulos 12px, cards e compromissos 15px */
+.section-kicker{font-size:12px;letter-spacing:.2em}
+.card p{font-size:15px;line-height:1.7}
+.agenda-item p{font-size:15px;line-height:1.7}
+
+/* Ritmo entre seções claras: frentes no papel secundário (cards seguem no papel claro) */
+.pillars{background:var(--paper2)}
+
+/* Áreas de toque de ~44px sem aumentar a fonte */
+nav a{display:inline-flex;align-items:center;min-height:44px}
+.tab{min-height:44px}
+.skip{z-index:30;min-height:44px;display:inline-flex;align-items:center}
+
+/* Cabeçalho fixo em dois estados: ver bloco "Cabeçalho · dois estados" no fim do arquivo. */
+
+/* A ideia: só opacidade, para variar o ritmo das entradas */
+.intro>.reveal{transform:none;transition-duration:900ms}
+
+/* Manifesto: título emerge por máscara, linha a linha. O JS cria uma camada visual
+   aria-hidden (o texto completo fica para leitores de tela) e restaura o HTML ao final.
+   A máscara tem folga em volta da palavra para não cortar acentos, itálico e descendentes. */
+.manifesto{--m-dur:900ms;--m-ease:cubic-bezier(.16,1,.3,1);--m-p-delay:500ms}
+.manifesto h2 .m-layer,.manifesto h2 .mw,.manifesto h2 .mw-i{color:inherit;font-style:inherit}
+.m-armed .mw{display:inline-block;clip-path:inset(-.4em -.3em -.26em -.3em)}
+.m-armed .mw-i{display:inline-block;transform:translate3d(0,135%,0);transition:transform var(--m-dur) var(--m-ease) var(--d,0ms)}
+.m-armed.m-in .mw-i{transform:none}
+.m-armed>.section-kicker{opacity:0;transition:opacity 600ms var(--ease-out)}
+.m-armed>p{opacity:0;transform:translate3d(0,12px,0);transition:opacity 700ms var(--ease-out) var(--m-p-delay),transform 700ms var(--ease-out) var(--m-p-delay)}
+.m-armed.m-in>.section-kicker,.m-armed.m-in>p{opacity:1;transform:none}
+.m-armed:after,.m-armed:before{opacity:0;scale:.92;transition:opacity 1300ms var(--ease-out),scale 1500ms var(--m-ease)}
+.m-armed.m-in:after{opacity:.16;scale:1}
+.m-armed.m-in:before{opacity:.18;scale:1}
+
+/* Foto final: revelação por máscara e escala 1,04 → 1, uma única vez */
+.p-armed .closing-photo{clip-path:inset(0 0 0 100%);scale:1.04;transform-origin:50% 20%;transition:clip-path 1200ms cubic-bezier(.65,0,.35,1),scale 1800ms var(--ease-out)}
+.p-armed.p-in .closing-photo{clip-path:inset(0);scale:1}
+
+@media(min-width:761px){
+  /* Cards: títulos e descrições alinhados entre si (subgrid) */
+  .cards{grid-template-rows:auto auto 1fr}
+  .card{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-content:start}
+  .card h3{align-self:end}
+}
+@media(max-width:760px){
+  .nav-cta{min-height:44px}
+  .card{min-height:0}
+  /* Manifesto no celular: versão breve, sem escala nos grafismos */
+  .m-armed:after,.m-armed:before{scale:none;transition:opacity 500ms var(--ease-out)}
+  .p-armed .closing-photo{transition-duration:700ms,1000ms}
+}
+/* Larguras extremas (<300px, ex.: zoom alto): rótulo e palavras longas como "responsabilidade" cabem sem corte */
+@media(max-width:299px){
+  .section-kicker{letter-spacing:.12em}
+  .card p,.agenda-item p{font-size:min(15px,calc((100vw - 48px)*.122))}
+}
+/* Iluminação dourada dos botões amarelos (.button)
+   - repouso (no próprio botão, estático): sombra curta de profundidade + halo dourado discreto
+   - intensificação (::before): halo mais amplo pré-desenhado; só a opacidade anima (interrompível, sem saltos)
+   A sombra externa nunca pinta dentro da caixa do botão: fundo e texto ficam intactos.
+   Movimento reduzido: a regra global zera as transições (troca instantânea). */
+.button{
+  --glow:224,182,77;            /* = var(--gold) #e0b64d, origem da luz */
+  --halo-boost:1;               /* intensidade máxima do hover/foco, ajustada por fundo */
+  position:relative;isolation:isolate;
+  box-shadow:
+    0 1px 2px rgba(0,0,0,.42),                 /* profundidade curta */
+    0 6px 12px -6px rgba(0,0,0,.5),
+    0 2px 14px -3px rgba(var(--glow),.34),     /* luz junto ao botão */
+    0 10px 34px -10px rgba(var(--glow),.42)    /* dissipação para baixo */
+}
+.button:before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  box-shadow:
+    0 3px 16px -2px rgba(var(--glow),.42),
+    0 12px 44px -6px rgba(var(--glow),.38);
+  opacity:0;transition:opacity 260ms var(--ease-out)
+}
+@media(hover:hover){.button:hover:before{opacity:var(--halo-boost)}}
+/* Teclado: destaque imediato; o contorno de foco continua sendo o indicador */
+.button:focus-visible:before{opacity:var(--halo-boost);transition:none}
+/* Fechamento: fundo mais escuro e uniforme, a luz já se destaca com menos intensidade */
+.closing .button{--halo-boost:.82}
+
+/* ===== Hero · composição de referência (11/11/2026) =======================
+   Isolado em header/.hero: as demais seções não mudam. Medidas tiradas da referência
+   de 1672×941 px (1vw ≈ 16,7 px) e limitadas por clamp() nas outras larguras.
+   Arquivos: assets/hero/ (kit) e assets/otimizadas/ (WebP gerados a partir dele). */
+:root{--hero-serif:"Iowan Old Style","Iowan",Charter,"Bitstream Charter",Georgia,"Times New Roman",serif;--hero-gold:#ebb73c}
+
+/* Cabeçalho: medalhão (recorte da logo original) | divisor | lettering do kit */
+header{padding:clamp(18px,1.4vw,24px) clamp(20px,4.3vw,72px) 0 clamp(20px,6vw,100px)}
+.brand{gap:clamp(12px,1.2vw,20px)}
+.brand-mark{width:clamp(52px,5.2vw,86px);height:clamp(52px,5.2vw,86px);max-height:none;border-width:2px;box-shadow:0 0 0 3px rgba(122,14,18,.85),0 0 0 4px rgba(224,182,77,.25),0 6px 18px rgba(0,0,0,.45)}
+.brand-word{display:flex;flex-direction:column;align-items:flex-start;width:clamp(104px,10.6vw,177px);padding-left:clamp(12px,1.2vw,20px);border-left:1px solid rgba(224,182,77,.55);position:relative}
+.brand-word img{display:block;height:auto}
+.bw-politica{width:83%;margin-left:1%}
+.bw-ancestral{width:100%;margin-top:-3%}
+.brand-word:after{content:"";position:absolute;left:34%;bottom:-6%;width:52%;height:4px;background:url('../assets/hero/10_traco_vermelho.svg') center/100% 100% no-repeat;rotate:-3deg;opacity:.9}
+nav{gap:clamp(18px,2.8vw,46px)}
+nav a{font-size:clamp(12px,1.14vw,19px);font-weight:500;letter-spacing:.025em;color:#f3ece4}
+.nav-cta{gap:.3em;padding:0 clamp(14px,1.55vw,26px);min-height:clamp(44px,3.25vw,54px);border-color:rgba(232,206,160,.8);border-radius:2px}
+/* Linha dourada fina abaixo do cabeçalho (só no estado natural; o compacto já tem a sua) */
+header:after{content:"";position:absolute;left:max(23%,240px);right:3.5%;bottom:0;height:1px;background:linear-gradient(90deg,rgba(224,182,77,0),rgba(224,182,77,.55) 6%,rgba(224,182,77,.5) 88%,rgba(224,182,77,0));pointer-events:none;transition:opacity .3s}
+
+/* Fundo: vinho e preto, luz quente atrás da placa, textura e pinceladas suaves */
+.hero{
+  min-height:max(680px,min(100svh,56.3vw));align-items:flex-start;isolation:isolate;
+  padding:clamp(118px,10.9vw,182px) clamp(24px,7.95vw,160px) clamp(56px,5.8vw,98px);
+  background:
+    radial-gradient(ellipse 22% 26% at 62% 20%,rgba(176,92,34,.42),transparent 72%),
+    radial-gradient(ellipse 40% 55% at 73% 52%,rgba(112,16,20,.55),transparent 72%),
+    radial-gradient(ellipse 30% 40% at 100% 85%,rgba(120,10,18,.45),transparent 70%),
+    radial-gradient(ellipse 28% 38% at 0% 100%,rgba(96,6,12,.55),transparent 72%),
+    linear-gradient(100deg,#120506 0%,#170706 30%,#2a090b 58%,#3a0a0e 100%)
+}
+/* textura de ruído do kit + pinceladas diagonais muito suaves */
+.hero:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    url('../assets/hero/11_ruido_textura.svg') center/cover,
+    repeating-linear-gradient(-32deg,rgba(255,226,190,.018) 0 1px,transparent 1px 7px,rgba(0,0,0,.05) 7px 9px,transparent 9px 17px);
+  mix-blend-mode:soft-light;opacity:.9}
+/* grafismo triangular no canto inferior esquerdo (reaproveita o parallax do antigo anel) */
+.hero:after{right:auto;left:-18px;top:auto;bottom:-30px;width:clamp(150px,13vw,230px);height:clamp(260px,23vw,380px);aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;z-index:0;pointer-events:none;
+  background:url('../assets/hero/08_padrao_triangular.svg') 0 0/clamp(48px,4.5vw,76px) auto repeat;opacity:.42;
+  -webkit-mask-image:radial-gradient(circle at 0 100%,#000 28%,transparent 72%);mask-image:radial-gradient(circle at 0 100%,#000 28%,transparent 72%)}
+
+/* Texto */
+.hero-content{max-width:min(760px,44.7vw);z-index:2}
+.hero .eyebrow{font-size:clamp(11px,.9vw,15px);letter-spacing:.33em;font-weight:500;color:var(--hero-gold);gap:clamp(12px,1.2vw,20px)}
+.hero .eyebrow:before{width:clamp(30px,2.8vw,47px);height:2px;background:#c8141c}
+.hero h1{font:400 clamp(54px,6.3vw,112px)/.885 var(--hero-serif);letter-spacing:-.024em;margin:clamp(22px,2.1vw,36px) 0 clamp(20px,1.8vw,30px);max-width:6.5em;color:#fbf5ec;-webkit-text-stroke:.007em currentColor;paint-order:stroke fill}
+.hero h1 em{display:block;font-style:italic;color:var(--hero-gold);letter-spacing:-.018em}
+.hero p{max-width:min(565px,100%);font-size:clamp(15px,1.14vw,19px);letter-spacing:.018em;line-height:1.58;color:#eee5da;margin:0 0 clamp(30px,2.9vw,48px)}
+
+/* Botão: acabamento dourado da referência; brilho reforçado por estar sobre fundo vinho */
+.hero .button{
+  font-size:clamp(13px,1.14vw,19px);letter-spacing:.03em;gap:clamp(13px,1.6vw,26px);
+  padding:clamp(15px,1.14vw,19px) clamp(20px,2.2vw,37px);border:1px solid rgba(255,226,140,.7);border-radius:3px;
+  background-color:var(--hero-gold);background-image:linear-gradient(120deg,rgba(255,238,175,.42),rgba(255,238,175,0) 46%,rgba(150,88,8,.16));
+  box-shadow:0 1px 2px rgba(0,0,0,.45),0 6px 12px -6px rgba(0,0,0,.55),0 0 18px -2px rgba(var(--glow),.42),0 10px 38px -8px rgba(var(--glow),.5)
+}
+.hero .button:hover{background-color:#f1c552;background-image:linear-gradient(120deg,rgba(255,238,175,.42),rgba(255,238,175,0) 46%,rgba(150,88,8,.16))}
+.hero .button:before{border-radius:inherit}
+.hero .button span{font-size:1.4em;line-height:1}
+
+/* Arte: a placa original completa é uma unidade; anéis e pinceladas ficam atrás dela */
+.hero-art{position:absolute;z-index:1;right:clamp(24px,9.7vw,200px);top:49.3%;width:min(35.6vw,640px);transform:translateY(-50%)}
+.hero .hero-logo{position:relative;z-index:2;inset:auto;display:block;width:100%;height:auto;transform:none;margin:0;border:0;border-radius:0;background:none;box-shadow:none;filter:drop-shadow(0 26px 34px rgba(0,0,0,.5))}
+.hero-art:before{content:"";position:absolute;z-index:0;left:-34%;top:-30%;width:120%;height:105%;background:radial-gradient(closest-side,rgba(200,112,40,.14),rgba(200,112,40,.06) 55%,rgba(200,112,40,0));pointer-events:none}
+.hero-ring{position:absolute;z-index:0;left:calc(50% - 3%);top:calc(50% + 2%);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;translate:0 calc(var(--par-ring,0px)*.6)}
+.hero-ring-1{width:134%;border:1.5px solid rgba(226,170,72,.5)}
+.hero-ring-2{width:110%;border:1px solid rgba(226,170,72,.38)}
+.hero-brush{position:absolute;z-index:1;aspect-ratio:575/147;pointer-events:none;
+  background:url('../assets/hero/06_pincelada_dourada.png') center/contain no-repeat;
+  background-image:image-set(url('../assets/otimizadas/hero-pincelada-dourada.webp') type("image/webp"),url('../assets/hero/06_pincelada_dourada.png') type("image/png"));
+  translate:0 var(--par-ring,0px)}
+.hero-brush-1{width:92%;left:-50%;top:80%;rotate:-34deg}
+.hero-brush-2{width:84%;left:80%;top:30%;rotate:-34deg}
+.motion .hero-ring,.motion .hero-brush{animation:pa-fade 1100ms var(--ease-out) 350ms backwards}
+
+/* Frase sobre Salvador, com fio dourado à esquerda */
+.hero-note{z-index:2;right:clamp(24px,4.1vw,80px);bottom:clamp(24px,4.5vw,80px);font:italic clamp(13px,1.2vw,20px)/1.3 var(--hero-serif);letter-spacing:.01em;color:#f2e6d6;display:flex;align-items:center;gap:clamp(14px,1.8vw,30px)}
+.hero-note:before{content:"";width:clamp(48px,9.3vw,156px);height:1px;background:linear-gradient(90deg,rgba(224,182,77,.2),rgba(224,182,77,.8))}
+
+/* Tablet e notebook estreito: texto e placa sem se tocar */
+@media(min-width:761px) and (max-width:1100px){
+  .hero-art{width:min(35.6vw,640px)}
+  .hero-content{max-width:46vw}
+}
+
+/* Celular: uma coluna — texto, botão, arte e frase */
+@media(max-width:760px){
+  header{padding:16px 20px 14px}
+  .brand-word{width:100px}
+  header:after{left:20px;right:20px}
+  .hero{padding:118px 24px 36px;min-height:0;align-items:stretch}
+  .hero-content{max-width:none}
+  .hero h1{font-size:clamp(42px,13.2vw,64px);margin:22px 0 22px}
+  .hero p{font-size:16px}
+  .hero-art{position:relative;order:1;right:auto;top:auto;transform:none;width:min(84vw,440px);align-self:center;margin:56px 0 18px}
+  .hero-note{order:2;position:relative;right:auto;bottom:auto;margin-top:24px;justify-content:flex-end;font-size:14px;text-align:right}
+  .hero-note:before{flex:0 0 36px;width:36px}
+  .hero:after{left:-14px;bottom:-30px;width:130px;height:240px;right:auto}
+}
+@media(max-width:359px){.brand-word{display:none}}
+@media(max-width:299px){header{padding-left:16px;padding-right:16px}.hero{padding-left:16px;padding-right:16px}.hero h1{font-size:min(42px,calc((100vw - 40px)*.215))}}
+
+@media(prefers-reduced-motion:reduce){.hero-ring,.hero-brush{translate:none!important}}
+
+/* ===== Cabeçalho · dois estados (11/11/2026) =====================================
+   Amplo no topo (integrado à hero); compacto em vidro fumê marrom ao rolar.
+   .is-fixed e .is-compact vêm do JS; sem JS o cabeçalho fica absoluto como antes.
+   O vidro é uma camada própria (:before): só o fundo é translúcido, o conteúdo
+   continua opaco. A camada aparece por opacidade; o blur não é animado. */
+html{scroll-padding-top:92px}
+header.is-fixed{position:fixed;z-index:20}
+header{--head-t:250ms var(--ease-out);transition:padding var(--head-t)}
+header .brand-mark{transition:width var(--head-t),height var(--head-t)}
+header .brand-word{transition:width var(--head-t)}
+header:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity var(--head-t);
+  background:linear-gradient(180deg,rgba(40,21,12,.58),rgba(32,17,10,.54));
+  -webkit-backdrop-filter:blur(14px) saturate(1.45) brightness(.62);backdrop-filter:blur(14px) saturate(1.45) brightness(.62);
+  box-shadow:inset 0 -1px 0 rgba(224,182,77,.34),0 10px 26px -14px rgba(0,0,0,.55)}
+header{isolation:isolate}
+header:after{transition:opacity var(--head-t)}
+header.is-compact{padding-top:8px;padding-bottom:8px}
+header.is-compact:before{opacity:1}
+header.is-compact:after{opacity:0}
+header.is-compact .brand-mark{width:50px;height:50px}
+header.is-compact .brand-word{width:86px}
+header.no-anim,header.no-anim *,header.no-anim:before,header.no-anim:after{transition:none!important}
+@supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+  header:before{background:rgba(28,17,12,.95)}
+}
+@media(max-width:760px){
+  html{scroll-padding-top:72px}
+  header.is-compact{padding-top:6px;padding-bottom:6px}
+  header.is-compact .brand-mark{width:40px;height:40px}
+  header.is-compact .brand-word{width:72px}
+}
+
+/* ===== Empilhamento das seções (11/11/2026, teste) ==================================
+   Ativo só com .stack-on (JS, sem movimento reduzido). Cada seção a partir de "A ideia"
+   ganha fundo opaco (o mesmo papel que antes vinha do body) e uma camada maior que a
+   anterior; .is-stack a torna sticky. top e z-index vêm do JS. Cabeçalho (20) e rodapé
+   ficam acima de todas. */
+.stack-on main>section:not(.hero){position:relative;background-color:var(--paper)}
+.stack-on main>section.is-stack{position:sticky}
+.stack-on main>section:not(.hero):not(:first-of-type){box-shadow:0 -18px 36px -22px rgba(17,12,11,.38)}
+.stack-on body>footer{position:relative;z-index:15}
+.stack-on{scroll-padding-top:calc(var(--stack-head,66px) + 24px)}
+
+
+/* Retrato vertical: mostrar a imagem inteira sem ampliar/cortar rosto ou cabelo. */
+.closing .closing-photo{object-fit:contain;object-position:center center}
+.closing.p-armed .closing-photo{scale:1}
+
+/* ===== Formulário "Participe" (16/11/2026) — Netlify Forms, sem anexos por ora ===== */
+.participe-form{margin:34px 0 0;max-width:560px;display:grid;gap:16px}
+.pf-title{font:400 22px/1.2 var(--serif);letter-spacing:-.02em;color:#fff;margin:0}
+.pf-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pf-field{display:grid;gap:7px;min-width:0}
+.pf-field label{font-size:13px;font-weight:600;letter-spacing:.02em;color:#f3e9da}
+.pf-opt{font-weight:400;color:#bfb2a2}
+.pf-field input,.pf-field textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;line-height:1.5;color:#fff;background:rgba(255,248,236,.07);border:1px solid rgba(224,182,77,.38);border-radius:0;padding:11px 13px;min-height:46px;transition:border-color .2s,background-color .2s}
+.pf-field textarea{resize:vertical;min-height:130px}
+.pf-field input:hover,.pf-field textarea:hover{border-color:rgba(224,182,77,.62)}
+.pf-field input:focus-visible,.pf-field textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-color:var(--gold);background:rgba(255,248,236,.11)}
+.pf-consent{display:flex;gap:11px;align-items:flex-start}
+.pf-consent input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--gold)}
+.pf-consent label{font-size:13px;line-height:1.6;color:#e0d6c9}
+.pf-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:4px}
+.pf-actions .button{border:0;cursor:pointer;font-family:inherit}
+.pf-actions .button[disabled]{opacity:.65;cursor:progress}
+.pf-back{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#e0d6c9;font-size:12px;font-weight:700;letter-spacing:.06em;text-decoration:underline;text-decoration-color:rgba(224,182,77,.5);text-underline-offset:4px}
+.pf-back:hover{color:#fff;text-decoration-color:var(--gold)}
+.closing p.pf-status{margin:0;font-size:14px;min-height:1.6em}
+.pf-status.is-ok{color:var(--gold)}
+.pf-status.is-err{color:#ffb4a8}
+.participe-form.was-validated :user-invalid,.participe-form.was-validated input:invalid,.participe-form.was-validated textarea:invalid{border-color:#ff8f80}
+@media(max-width:760px){.pf-row{grid-template-columns:1fr}.participe-form{margin-top:26px}}

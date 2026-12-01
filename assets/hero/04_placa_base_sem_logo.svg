@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 590" role="img" aria-label="Placa ornamental sem marca">
+<defs>
+ <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c1110"/><stop offset="0.48" stop-color="#0c0a0b"/><stop offset="1" stop-color="#0b0a0c"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#b77d29"/><stop offset=".35" stop-color="#f7ce58"/><stop offset=".75" stop-color="#9c641f"/><stop offset="1" stop-color="#e9b944"/></linearGradient>
+ <filter id="noise" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".42" numOctaves="3" seed="14" stitchTiles="stitch" result="t"/><feColorMatrix in="t" type="saturate" values="0" result="gray"/><feComponentTransfer in="gray"><feFuncA type="linear" slope=".12"/></feComponentTransfer></filter>
+ <clipPath id="clip"><path d="M15 552 L23 146 L66 134 L84 94 L113 80 L131 38 L591 13 L600 26 L611 36 L610 540 L592 560 L37 564 Z"/></clipPath>
+</defs>
+<path d="M15 552 L23 146 L66 134 L84 94 L113 80 L131 38 L591 13 L600 26 L611 36 L610 540 L592 560 L37 564 Z" fill="url(#plate)" stroke="url(#line)" stroke-width="3"/>
+<path d="M26 537 L43 518 Q92 516 130 526 T241 523 T360 528 L595 523 L594 551 L39 554 Z" fill="#5c0a0c" opacity=".78"/>
+<rect x="15" y="10" width="595" height="554" filter="url(#noise)" clip-path="url(#clip)" opacity=".56"/>
+<path d="M15 552 L23 146 L66 134 L84 94 L113 80 L131 38 L591 13 L600 26 L611 36 L610 540 L592 560 L37 564 Z" fill="none" stroke="#d5a33e" stroke-width="1.5"/>
+</svg>
