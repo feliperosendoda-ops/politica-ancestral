@@ -595,3 +595,10 @@ header nav .nav-giro { display: inline-flex; align-items: center; min-height: 44
 .giro-card .giro-visual strong { font-size: clamp(25px, 3vw, 42px); }
 .story-main .news-photo { margin: 24px 0; }
 .story-main .news-photo img { border-radius: 12px 12px 0 0; }
+
+.giro-copy .news-photo {
+  margin: 0 0 16px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.giro-copy .news-photo figcaption a { font-weight: inherit; }
