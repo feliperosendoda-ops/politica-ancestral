@@ -511,3 +511,39 @@ footer { background: #052f2b; color: #e7ebdf; }
   .closing::before { background: rgba(250,245,236,.94); }
   .intro::after, .pillars::after, .agenda::after { width: min(55vw, 300px); }
 }
+
+
+header nav .nav-giro { display: inline-flex; align-items: center; min-height: 44px; }
+.giro { border-top: 1px solid var(--line); padding-block: clamp(40px, 7vw, 96px); }
+.giro-head { margin-bottom: 28px; }
+.giro-head .section-kicker { margin-bottom: 10px; }
+.giro-head h2 { margin: 0; font: 800 clamp(36px, 6vw, 72px)/1 var(--sans); letter-spacing: -.045em; }
+.giro-head p { color: var(--muted); margin: 12px 0 0; }
+.giro-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.giro-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: #fffbf3; }
+.giro-visual {
+  display: grid;
+  align-content: center;
+  gap: 8px;
+  min-height: 150px;
+  padding: 20px;
+  color: var(--paper);
+  background: var(--blue) url('../assets/adinkra-pattern.svg') right -30px center / 140px no-repeat;
+  border-bottom: 4px solid var(--gold);
+}
+.giro-card:nth-child(2) .giro-visual { background-color: var(--red); }
+.giro-card:nth-child(3) .giro-visual { background-color: #103731; }
+.giro-visual strong { font: 800 clamp(30px, 4vw, 56px)/1 var(--sans); }
+.giro-visual span { font-weight: 700; font-size: .87rem; }
+.giro-copy { display: flex; flex-direction: column; flex: 1; padding: 20px; }
+.giro-copy .giro-category { color: var(--red); font-size: .8rem; font-weight: 800; margin: 0 0 10px; }
+.giro-copy h3 { margin: 0; font-size: clamp(19px, 2vw, 25px); line-height: 1.18; letter-spacing: -.025em; }
+.giro-copy p { color: var(--muted); line-height: 1.6; margin: 12px 0 16px; }
+.giro-copy a { margin-top: auto; color: var(--blue); font-weight: 750; text-underline-offset: 3px; }
+.giro-editorial { margin-top: 22px; padding: 18px 22px; border-left: 4px solid var(--gold); background: var(--paper2); }
+.giro-editorial h3 { margin: 0 0 8px; }
+.giro-editorial p { margin: 0 0 8px; line-height: 1.6; }
+.giro-editorial p:last-child { margin-bottom: 0; }
+@media (max-width: 900px) {
+  .giro-grid { grid-template-columns: 1fr; }
+}
