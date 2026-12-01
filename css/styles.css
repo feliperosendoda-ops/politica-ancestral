@@ -628,3 +628,15 @@ header .editorial-nav a { display: inline-flex; align-items: center; min-height:
   header:has(.editorial-nav) + main .hero { padding-top: 150px; }
   .editorial-column { grid-template-columns: 1fr; }
 }
+
+
+.news-home > header, .news-home > header.is-fixed { position: sticky; top: 0; z-index: 20; }
+.news-home > header.is-compact::after { opacity: 1; }
+.news-home .giro { padding-top: clamp(28px, 4vw, 60px); border-top: 0; }
+.news-home .giro-head h1 { margin: 0; font: 800 clamp(36px, 6vw, 72px)/1 var(--sans); letter-spacing: -.045em; }
+.giro-lead { border-top: 4px solid var(--red); }
+.giro-lead .giro-copy h3 { font-size: clamp(24px, 3.1vw, 42px); }
+@media (min-width: 901px) {
+  .news-home .giro-grid { grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr)); }
+  .giro-lead .giro-photo-banner { min-height: 205px; }
+}
