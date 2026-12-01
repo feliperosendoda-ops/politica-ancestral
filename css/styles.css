@@ -557,3 +557,14 @@ header nav .nav-giro { display: inline-flex; align-items: center; min-height: 44
 .story-main article > p:not(.section-kicker) { font-size: clamp(16px, 2vw, 19px); line-height: 1.75; }
 .story-main .story-meta { color: var(--muted); margin-bottom: 34px; }
 .story-source { margin-top: 30px; padding: 16px; background: var(--paper2); border-left: 4px solid var(--gold); font-weight: 700; }
+
+
+.news-photo { margin: 0; }
+.news-photo img { display: block; width: 100%; height: auto; background: var(--paper2); }
+.news-photo figcaption { padding: 8px 12px; font-size: .75rem; line-height: 1.5; color: var(--muted); background: var(--paper); }
+.news-photo a { text-underline-offset: 2px; }
+.giro-card .news-photo img { aspect-ratio: 16 / 10; object-fit: cover; }
+.giro-card .giro-visual { min-height: 0; padding-block: 14px; }
+.giro-card .giro-visual strong { font-size: clamp(25px, 3vw, 42px); }
+.story-main .news-photo { margin: 24px 0; }
+.story-main .news-photo img { border-radius: 12px 12px 0 0; }
