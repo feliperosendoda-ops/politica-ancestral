@@ -547,3 +547,13 @@ header nav .nav-giro { display: inline-flex; align-items: center; min-height: 44
 @media (max-width: 900px) {
   .giro-grid { grid-template-columns: 1fr; }
 }
+
+
+.giro-copy h3 a { color: inherit; text-decoration: none; }
+.giro-copy h3 a:is(:hover,:focus-visible) { color: var(--red); text-decoration: underline; }
+.story-page header { position: relative; }
+.story-main { max-width: 850px; min-height: 75vh; margin: auto; padding: clamp(36px, 8vw, 95px) clamp(24px, 5vw, 56px); }
+.story-main h1 { color: var(--ink); font: 800 clamp(31px, 6vw, 64px)/1.04 var(--sans); margin: 0 0 18px; letter-spacing: -.04em; }
+.story-main article > p:not(.section-kicker) { font-size: clamp(16px, 2vw, 19px); line-height: 1.75; }
+.story-main .story-meta { color: var(--muted); margin-bottom: 34px; }
+.story-source { margin-top: 30px; padding: 16px; background: var(--paper2); border-left: 4px solid var(--gold); font-weight: 700; }
