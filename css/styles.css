@@ -362,3 +362,95 @@ header.no-anim,header.no-anim *,header.no-anim:before,header.no-anim:after{trans
 .pf-status.is-err{color:#ffb4a8}
 .participe-form.was-validated :user-invalid,.participe-form.was-validated input:invalid,.participe-form.was-validated textarea:invalid{border-color:#ff8f80}
 @media(max-width:760px){.pf-row{grid-template-columns:1fr}.participe-form{margin-top:26px}}
+
+
+/* Identidade visual dos Giros do Política Ancestral */
+:root {
+  --paper: #faf5ec;
+  --paper2: #f4e8d2;
+  --ink: #103731;
+  --blue: #064641;
+  --red: #a82d14;
+  --orange: var(--red);
+  --gold: #efad17;
+  --muted: #46605a;
+  --line: rgba(6, 70, 65, .18);
+  --hero-gold: var(--gold);
+}
+
+header, header.is-compact { background: var(--paper); }
+header::before { display: none; }
+header::after {
+  inset: auto 0 0;
+  height: 4px;
+  opacity: 1;
+  background: linear-gradient(90deg, var(--blue) 44%, var(--red) 44% 76%, var(--gold) 76%);
+}
+header .brand-mark, header.is-compact .brand-mark {
+  width: clamp(128px, 19vw, 210px);
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+header.is-compact .brand-mark { width: clamp(112px, 15vw, 154px); }
+header nav a { color: var(--ink); font-weight: 700; }
+header nav a:hover { color: var(--red); }
+header .nav-cta {
+  border: 1px solid var(--blue);
+  border-radius: 999px;
+  background: var(--blue);
+  color: white;
+}
+header .nav-cta:hover { background: var(--red); border-color: var(--red); color: white; }
+
+.hero {
+  background: var(--paper);
+  color: var(--ink);
+  padding-top: clamp(152px, 14vw, 216px);
+}
+.hero::before, .hero::after, .hero-art::before { display: none; }
+.hero .eyebrow, .hero-note { color: var(--blue); }
+.hero .eyebrow::before { background: var(--gold); }
+.hero h1 {
+  font: 800 clamp(48px, 5.7vw, 90px)/.98 var(--sans);
+  color: var(--ink);
+  max-width: 11em;
+  letter-spacing: -.048em;
+  -webkit-text-stroke: 0;
+}
+.hero h1 em { color: var(--red); font-weight: inherit; font-style: normal; }
+.hero p { color: var(--muted); }
+.hero-art { width: min(29vw, 365px); }
+.hero .hero-logo { filter: none; mix-blend-mode: multiply; }
+.hero .button, .button {
+  background: var(--gold);
+  color: var(--ink);
+  border-radius: 999px;
+  box-shadow: none;
+}
+.hero .button:hover, .button:hover { background: #f7c34b; }
+.manifesto { background: var(--blue); }
+.explore { background: #f6e9cc; }
+.cards { gap: 16px; background: transparent; border: 0; }
+.card {
+  background: #fffbf3;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--blue);
+  border-radius: 16px;
+}
+.card:nth-child(2) { border-top-color: var(--red); }
+.card:nth-child(3) { border-top-color: var(--gold); }
+.closing { background: #073b36; }
+.closing::before { background: linear-gradient(90deg, #073b36 0%, #073b36 40%, rgba(7, 59, 54, .25) 100%); }
+footer { background: #052f2b; color: #e7ebdf; }
+
+@media (max-width: 760px) {
+  .hero { padding-top: 126px; }
+  .hero h1 { font-size: clamp(36px, 9vw, 60px); }
+  .hero-art { width: min(59vw, 270px); margin-top: 28px; }
+  .closing::before { background: linear-gradient(180deg, rgba(7, 59, 54, .65), #073b36 73%); }
+}
